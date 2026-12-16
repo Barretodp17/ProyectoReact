@@ -1,0 +1,29 @@
+:root {
+    --color-fondo: #f3f6fb;
+    --color-fondo-acento: #e8effa;
+    --color-superficie: #ffffff;
+    --color-primario: #2563eb;
+    --color-primario-suave: rgba(37, 99, 235, 0.14);
+    --color-texto: #0f172a;
+    --color-texto-secundario: #475569;
+    --color-borde: #e2e8f0;
+    --sombra-suave: 0 10px 25px rgba(15, 23, 42, 0.06);
+    --sombra-elevada: 0 20px 40px rgba(15, 23, 42, 0.12);
+    --radio-tarjeta: 20px;
+    --transicion-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(180deg, var(--color-fondo) 0%, var(--color-fondo-acento) 100%);
+    color: var(--color-texto);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
